@@ -1,2 +1,2 @@
 # Blogpage
-Bog page using html and css
+Blog page using html and css
